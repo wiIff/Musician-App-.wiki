@@ -90,5 +90,23 @@ Despite not having much in the way of a unique style compared to other apple pro
 
 * Principle or similarity - All 3 sites represent artists as circles and songs/albums as squares
 
- 
+
+# Target Audience Research 
+
+## Capturing the demographic
+
+### Age 
+16-24 year olds represent the largest weekly listening hours for music on streaming services, totalling 15.2 hours a week (according to a study on statista) 
+25-34 year olds represent the second largest, with around 14.6 hours a week.
+Past this point, online streaming service usage decreases, however the use case for services such as Spotify has increased since 2020.
+This emphasis on a decreasing user base as we ascend in age group is likely due to a tendency for younger people enjoying dynamic, interactive algorithms like Spotify DJ, in comparison to older generations preferring more rigid, linear formats - such as physical media or radio. This means it could be beneficial to subtly employ an algorithm like this in my site to maintain a strong, young user-base,
+
+### Gender
+On most streaming platforms, music streaming distribution is approximately 56% women to 44% Male
+Younger male generations also signify a higher proportion of genre tracking and manual curation of playlists whereas the female user base more commonly use mood based/publicly made playlists. This information goes to prove that pre-made playlists do still have a place in modern music streaming and should be made easily accessible on my site.
+
+### Apple Vs Android Users
+Although not easy to accommodate, it is a notable consideration that apple users are heavily tied to apple services such as apple music due to deals and easy compatibility with accounts. 
+
+
  
