@@ -53,7 +53,7 @@ The main difference between the Tencent sites, and the primary style considerati
 ### N/A monthly users ¬ 125m Paid Premium Subscriptions 
 
 ## UI Screenshots 
-<img width="1879" height="894" alt="image" src="https://github.com/user-attachments/assets/9f2a5db5-811e-4d66-9107-d206a2874fc6" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/9f2a5db5-811e-4d66-9107-d206a2874fc6" />
 
 ### House Style
 YouTube Music opts for an even more minimalistic UI than Spotify, using a very subtle animated blue - black background, a lighter shade of grey used for hover effects, and white emphasising which options have been toggled on. The accent colour of red is seldom used, separating YouTube’s approach to user interaction with Spotify's. I would interpret the reasoning for this design choice being red's association with cinematography through YouTube, Netflix and things being 'On Air', which causes it to feel less like a colour used to denote sound and music.
