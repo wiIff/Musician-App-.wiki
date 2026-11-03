@@ -64,12 +64,12 @@ The minimalistic design of the platform does successfully contribute to the laid
 As for general layout of the site, yet again YouTube takes a particularly simple approach, employing header with a rudimentary profile icon, search bar and logo, As well as a collapsible sidebar with 4 simple navigation options and user-made playlists.   
 
 # Apple Music 
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/ff776036-44bc-47a2-97de-46670cd08741" />
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/ff776036-44bc-47a2-97de-46670cd08741" />
 
 ### N/A monthly users ¬ Approx. 104m Paid Premium Subscriptions
 
 ## UI Screenshots 
-<img width="1919" height="906" alt="image" src="https://github.com/user-attachments/assets/44285b2d-133c-4aa5-90db-178a93116566" />
+<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/44285b2d-133c-4aa5-90db-178a93116566" />
 
 ### House Style
 Apple use their traditional house style, employing vast amounts of white space to place hierarchy on hero images and typography and create a sense of simplicity & luxury. It's the first of the major music streaming sites I've looked at to have a default light mode page, which contributes to a clean, upbeat feel when navigating the site. They use their bespoke San Francisco typeface to further tie into the brand. 
