@@ -10,7 +10,7 @@
 By far the biggest and Most Influential of the music streaming services, therefore accounting for the majority of my competitor analysis. Spotify has a concrete brand identity which is present throughout every touchpoint of the site. 
 
 ## UI screenshots 
-<img width="1904" height="935" alt="image" src="https://github.com/user-attachments/assets/04bdfd45-5e05-4c75-8314-71fd6363c4a2" />
+<img width="1004" height="463" alt="image" src="https://github.com/user-attachments/assets/04bdfd45-5e05-4c75-8314-71fd6363c4a2" />
 
 ## Spotify's brand identity
 Spotify usually uses a colour palette primarily consisting of Black, with tones of grey as a secondary colour, and their signature green as an accent. This choice always brings an emphasis on the green colour, which is what people would tend to associate with Spotify. It also also important/interesting to note that the shade of green in the logo was changed from a more savoury, lime coloured green (#81b71a) to the saturated, energetic colour they have used from 2015. 
