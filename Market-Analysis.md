@@ -39,7 +39,7 @@ Another noteworthy design choice is that the muted colour palate of a logged in 
 
 ## UI Screenshots 
 ### An example of the UI of these sites from QQ Music
-<img width="1864" height="885" alt="image" src="https://github.com/user-attachments/assets/5515d5dc-11db-4d2f-9a5d-76b7b25fbc28" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/5515d5dc-11db-4d2f-9a5d-76b7b25fbc28" />
 
 Most of the Tencent streaming services are vastly less noteworthy than Spotify, featuring relatively simple scroll-down navigation and listed items in flex box layouts to display albums. Focusing specifically on QQ Music, just like Spotify the site uses it's accent colour (coincidentally also green) to mark CTAs as well as provide the user with loading progression indicators/bread crumbs trails. 
 
