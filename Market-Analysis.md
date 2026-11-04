@@ -112,7 +112,3 @@ Although not easy to accommodate, it is a notable consideration that apple users
 
 The other 3 sites have a very simple, minimalistic look- because of this, I think a more flavourful, themed music player would be an interesting, mostly unexplored concept and could easily gain traction on the market. Additionally, it's been a trend lately that streaming services increasing incorporate an optional, social aspect, such as Spotify showcasing which song each of your friends are currently listening to, and I think it could be an effective move to fit this into my site in some way.
 
-### Potential Stylistic themes
-
-A homage to physical media would be an interesting stylistic choice for the project, with graphics, styling and touchpoints reminiscent of those of a CD or Vinyl player, while maintaining the minimalistic, yet customisable layout which works so effectively for Apple, YouTube and Spotify
- 
