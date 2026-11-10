@@ -14,7 +14,7 @@ Here are my user storyboards
 
 # Entity relationship diagrams
  
-<img width="1140" height="672" alt="image" src="https://github.com/user-attachments/assets/5c39b4be-f839-4507-9b3d-5e5337fc1d10" />
+<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/4e4331bc-2ead-4e68-8486-4929d9cefdaa" />
 
 # Sitemap 
 
