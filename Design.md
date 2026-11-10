@@ -8,9 +8,17 @@ I will expand on this concept from a stylistic point of view later in the design
  
 # User Storyboards 
 
+<img width="908" height="904" alt="image" src="https://github.com/user-attachments/assets/1cd8b210-696e-4658-8a4a-81ca1d828128" />
+
+Here are my user storyboards 
+
 # Entity relationship diagrams
  
 # Sitemap 
+
+<img width="1306" height="833" alt="image" src="https://github.com/user-attachments/assets/f0b2a90c-e5b5-48ec-a14f-d38c10f82caf" />
+
+Here is my sitemap
 
 # Moodboard
   
