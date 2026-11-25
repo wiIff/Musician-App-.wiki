@@ -8,7 +8,7 @@ I will expand on this concept from a stylistic point of view later in the design
 
 ## Brand Identity
 
-**Name **My streaming service will be called B-Side, in lieu of the name for songs included on the flip-side of Vinyl records. 
+**Name** My streaming service will be called B-Side, in lieu of the name for songs included on the flip-side of Vinyl records. 
 
 **Logo** A graffiti style capital B, in reference to my platform serving as a more user + artist centric space, without authority lying with labels and providers:
 
